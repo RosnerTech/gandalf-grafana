@@ -1,0 +1,12 @@
+# Environment files
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# IDE folders
+.idea/
+.vscode/
